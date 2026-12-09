@@ -16,18 +16,18 @@ Description: This automation code is designed to improve the speed of a security
 
 Technologies used: Powershell, Excel VBA, Regex
 
-# Macro 3
-Description: This code is a simple user interface for completing daily tasks in a company team
+# Website
+Description: This code is a website
 
-Technologies used: Excel VBA
+Technologies used: HTML, CSS, JavaScript
 
-# Macro 4
+# Application Macro 3
 Description: This code is a children's educational game with a daily calendar
 
 Technologies used: Excel VBA
 
-# Macro 5
-Description: This code was a visual for my assessment of the environmental and socioeconomic costs of fracturing
+# Macro 4
+Description: This code was a visual for my assessment of the environmental and socioeconomic costs
 
 Technologies used: Excel VBA
 
@@ -40,8 +40,5 @@ Technologies used: Azure, Canvas
 Description: This code is also designed to provide an interface for managing the different tasks of a security team
 
 Technologies used: Azure, Power Apps, Azure Databases, Azure Cosmos, SQL
-
-# ESG reporting reflection
-Description: this is a reflection of the ESG reporting certificate from the ESG Institute for sustainable business and environment practice 
 
 
